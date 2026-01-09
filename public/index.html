@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikSaver | No Watermark Downloader</title>
+    <meta name="description" content="Download TikTok videos without watermark in HD. Free and fast.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-brands fa-tiktok"></i></div>
+                <span>TikSaver</span>
+            </div>
+            <button id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div id="home-section">
+            <section class="hero">
+                <span class="pill-badge">No Watermark</span>
+                <h1>Save TikToks <br><span class="gradient-text">Instant & Free</span></h1>
+                <p>Paste a TikTok link below to download the clean video or audio.</p>
+                
+                <div class="input-wrapper">
+                    <div class="input-group">
+                        <i class="fa-brands fa-tiktok input-icon"></i>
+                        <input type="text" id="tiktok-url" placeholder="Paste link (e.g. tiktok.com/@user/video...)" autocomplete="off">
+                        <button id="get-video-btn">
+                            <span>Download</span> <i class="fa-solid fa-bolt"></i>
+                        </button>
+                    </div>
+                </div>
+                <p id="error-msg" class="error-text"></p>
+            </section>
+
+            <div id="loader" class="loader hidden"></div>
+
+            <section id="result-area" class="result-container hidden">
+                </section>
+
+            <article class="seo-content">
+                <h2>Why use TikSaver?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-droplet-slash"></i>
+                        <h3>No Watermark</h3>
+                        <p>Get clean videos without the TikTok logo or username overlay.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-infinity"></i>
+                        <h3>Unlimited</h3>
+                        <p>Download as many videos as you want. No limits, no fees.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-music"></i>
+                        <h3>MP4 & MP3</h3>
+                        <p>Save the video file or just extract the music/audio separately.</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div id="privacy-section" class="hidden">
+            <div class="legal-section">
+                <button class="btn-back" onclick="showHome()">Back</button>
+                <h1>Privacy</h1>
+                <div class="legal-content">
+                    <p>We do not store your downloads. All processing is done on the fly and we do not track your personal history.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="terms-section" class="hidden">
+            <div class="legal-section">
+                <button class="btn-back" onclick="showHome()">Back</button>
+                <h1>Terms</h1>
+                <div class="legal-content">
+                    <p>For educational use only. Respect copyright owners. Do not use this tool to infringe on intellectual property rights.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+  <footer>
+        <div class="container">
+            
+            <div class="social-row">
+                <a href="https://www.tiktok.com/@0zinox" target="_blank" class="social-link" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://www.instagram.com/0zinox" target="_blank" class="social-link" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <p class="made-by">Made by <span class="creator-name">0zinox</span></p>
+            <p class="copyright">&copy; 2026 TikSaver.</p>
+            
+            <div class="footer-links">
+                <a href="#" id="link-privacy">Privacy</a>
+                <a href="#" id="link-terms">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
